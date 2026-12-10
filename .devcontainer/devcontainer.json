@@ -1,0 +1,22 @@
+{
+  "name": "Recipe Sharing App",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "npm install",
+  "forwardPorts":,
+  "portsAttributes": {
+    "3000": {
+      "label": "Next.js App Preview",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "bradlc.vscode-tailwindcss",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
