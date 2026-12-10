@@ -2,7 +2,7 @@
   "name": "Recipe Sharing App",
   "image": "https://microsoft.com",
   "postCreateCommand": "if [ -f package.json ]; then npm install; fi",
-  "forwardPorts":,
+  "forwardPorts": [3000],
   "portsAttributes": {
     "3000": {
       "label": "Next.js App Preview",
